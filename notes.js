@@ -24,7 +24,7 @@ const TOOLS = {
   serenity: ["Serenity", "Patel's Labs", "A Discord bot that sets slowmode from channel activity, grown into a moderation platform.", "https://serenitybot.app", "/assets/work/serenity.svg"],
   capitalengine: ["CapitalEngine", "Patel's Labs", "A modular economy for Minecraft Paper servers.", "https://github.com/Patels-Labs/CapitalEngine", "/assets/work/capitalengine.png"],
   bertha: ["Big Bertha", "Patel's Labs", "A self-hosted dashboard for my Docker host: containers, logs and compose in one place.", null, "/assets/work/big-bertha.svg"],
-  nomad: ["Nomad Express", "Patel's Labs", "A cozy pixel-art farming and cooking game on a moving train.", null, "/assets/work/nomad-express.png"],
+  nomad: ["Nomad Express", "Patel's Labs", "A cozy pixel-art farming and cooking game on a moving train.", "https://patelheet30.itch.io/nomad-express", "/assets/work/nomad-express.png"],
   homegrown: ["HomeGrown", "Game", "An indie game in pre-release, and a big inspiration for Nomad Express.", "https://store.steampowered.com/app/1894560/HomeGrown/"],
   minecraft: ["Minecraft", "Game", "The block game.", "https://www.minecraft.net"],
   nuphynode: ["NuPhy Node 75", "Keyboard", "High-profile, with Red Max switches.", "https://nuphy.com/products/nuphy-node-series-high-profile"],
